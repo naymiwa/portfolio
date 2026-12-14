@@ -7,6 +7,7 @@ order: 115
 featured: true
 cover: '/images/projects/myday-cover.png'
 tags: ['Java', 'Spring Boot', 'PostgreSQL', 'JavaScript']
+demoUrl: 'https://myday-6m0u.onrender.com/'
 repoUrl: 'https://github.com/naymiwa/MyDay'
 ---
 
