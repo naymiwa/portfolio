@@ -88,6 +88,11 @@ const catBadge: Record<string, string> = {
                   <Icon name="github" class="h-4 w-4" /> Code
                 </a>
               )}
+              {p.data.designUrl && (
+                <a href={p.data.designUrl} target="_blank" rel="noopener noreferrer" class="link-underline inline-flex items-center gap-1 text-sm font-medium text-ink-muted">
+                  <Icon name="palette" class="h-4 w-4" /> Design
+                </a>
+              )}
             </div>
           </div>
         </article>
