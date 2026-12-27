@@ -1,6 +1,6 @@
 ---
 title: 'NusaSource: AI Sourcing Platform'
-description: 'PADECO 2026 finalist. A B2B platform connecting international buyers with Indonesian suppliers. An AI agent drafts the request for quotation, and the buyer approves before anything is sent.'
+description: 'PADECO VibeCoding 2026 finalist. A B2B platform connecting international buyers with Indonesian suppliers. AI agent drafts the request for quotation.'
 category: 'Web'
 date: '2026'
 order: 130
